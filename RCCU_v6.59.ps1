@@ -12828,7 +12828,10 @@ try {
     Write-Host ""
     $separator = "=" * 60
     Write-Host $separator
-    Write-Host "Retrobat Cleanup Utility - By Cutter81"
+    $profileUrl = "https://github.com/Cutter81"
+    $osc8Open = [char]27 + "]8;;" + $profileUrl + [char]27 + "\"
+    $osc8Close = [char]27 + "]8;;" + [char]27 + "\"
+    Write-Host ("Retrobat Cleanup Utility - By " + $osc8Open + "Cutter81" + $osc8Close)
     Write-Host $separator
     Write-Host "System root:"
     Write-Host $Root
